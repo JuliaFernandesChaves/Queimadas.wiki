@@ -24,7 +24,7 @@ Estados Unidos: Nos EUA, especialmente na Califórnia e no oeste, as queimadas t
 
 África Central e Subsaariana: Países como República Democrática do Congo, Zâmbia e outros enfrentam incêndios florestais Sudeste Asiático: Países como Indonésia e Malásia continuam lidando com queimadas, muitas vezes relacionadas ao plantio de óleo de palma e à degradação florestal, contribuindo para problemas de poluição do ar e saúde pública.
 
-Riscos:
+**Riscos:**
 
 Até a minha última atualização em outubro de 2023, os níveis de risco de queimadas variam bastante entre os países, dependendo de fatores climáticos, ambientais e de políticas de manejo de fogo. Aqui estão algumas informações gerais sobre o grau de risco de queimadas em diferentes regiões:
 
@@ -40,7 +40,7 @@ Risco variável, maior na região do Sahel e na África do Sul, onde queimadas s
 
 Risco moderado a alto em países como Índia, Indonésia (especialmente na Sumatra e Bornéu), onde queimadas são usadas para desmatamento e agricultura de queima. Queimadas na Indonésia contribuem para crises de poluição do ar na região.
 
-Datas:
+**Datas:**
 
 Brasil:
 
