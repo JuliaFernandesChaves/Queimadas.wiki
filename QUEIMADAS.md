@@ -18,7 +18,7 @@ Países com biomas de Savanas, Pradarias e florestas tropicais, como Angola, Rep
 
 Emissão de gases de efeito estufa: Contribuem para o aquecimento global e as mudanças climáticas. Perda de biodiversidade: Causa morte e deslocamento de animais, além da destruição de habitats. Problemas de saúde: A fumaça causa problemas respiratórios e cardiovasculares na população. Danos à economia: Afeta a agricultura, pecuária e o turismo. Desequilíbrio ambiental: Pode levar à desertificação e à perda de recursos naturais.
 
-Outros países:
+**Outros países:**
 
 Estados Unidos: Nos EUA, especialmente na Califórnia e no oeste, as queimadas têm aumentado em frequência e intensidade devido às mudanças climáticas e condições secas prolongadas. Em 2023, ocorreram vários incêndios de grande escala Austrália: Os incêndios florestais de 2023 continuam sendo uma preocupação, com áreas afetadas na Tasmânia, Nova Gales do Sul e outros estados. As condições de seca e temperaturas elevadas contribuem para a propagação dos incêndios.
 
